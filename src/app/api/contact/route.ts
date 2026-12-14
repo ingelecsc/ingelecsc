@@ -1,7 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { Resend } from "resend";
 
-const resend = new Resend(process.env.RESEND_API_KEY);
 const EMAIL_TO = process.env.EMAIL_TO ?? "info@ingelecsc.com";
 
 const FROM = "INGELEC San Carlos <noreply@ingelecsc.com>";
@@ -56,6 +55,7 @@ export async function POST(req: NextRequest) {
       ? `Postulación: ${position || "Sin perfil"} — ${name}`
       : `Consulta web: ${subject || "Sin asunto"} — ${name}`;
 
+    const resend = new Resend(process.env.RESEND_API_KEY);
     const { error } = await resend.emails.send({
       from: FROM,
       to: [EMAIL_TO],
