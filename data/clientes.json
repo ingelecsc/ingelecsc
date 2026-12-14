@@ -1,0 +1,17 @@
+[
+  {"id":"c-pb-leiner","nombre":"PB Leiner","sector":"Química","web":"","notas":"","contactos":[],"creadoEn":"2026-01-01T00:00:00.000Z","actualizadoEn":"2026-01-01T00:00:00.000Z"},
+  {"id":"c-milkaut","nombre":"Milkaut – Savencia","sector":"Alimentos","web":"","notas":"","contactos":[],"creadoEn":"2026-01-01T00:00:00.000Z","actualizadoEn":"2026-01-01T00:00:00.000Z"},
+  {"id":"c-royal-canin","nombre":"Royal Canin","sector":"Consumo masivo","web":"","notas":"","contactos":[],"creadoEn":"2026-01-01T00:00:00.000Z","actualizadoEn":"2026-01-01T00:00:00.000Z"},
+  {"id":"c-sadesa","nombre":"SADESA","sector":"Manufactura","web":"","notas":"","contactos":[],"creadoEn":"2026-01-01T00:00:00.000Z","actualizadoEn":"2026-01-01T00:00:00.000Z"},
+  {"id":"c-pronuser","nombre":"Pronuser","sector":"Alimentos","web":"","notas":"","contactos":[],"creadoEn":"2026-01-01T00:00:00.000Z","actualizadoEn":"2026-01-01T00:00:00.000Z"},
+  {"id":"c-molfino","nombre":"Molfino","sector":"Alimentos","web":"","notas":"","contactos":[],"creadoEn":"2026-01-01T00:00:00.000Z","actualizadoEn":"2026-01-01T00:00:00.000Z"},
+  {"id":"c-fimaco","nombre":"FIMACO","sector":"Manufactura","web":"","notas":"","contactos":[],"creadoEn":"2026-01-01T00:00:00.000Z","actualizadoEn":"2026-01-01T00:00:00.000Z"},
+  {"id":"c-sanitek","nombre":"Sanitek","sector":"Manufactura","web":"","notas":"","contactos":[],"creadoEn":"2026-01-01T00:00:00.000Z","actualizadoEn":"2026-01-01T00:00:00.000Z"},
+  {"id":"c-espaqfe","nombre":"ESPAQFE Ingeniería","sector":"Ingeniería","web":"","notas":"","contactos":[],"creadoEn":"2026-01-01T00:00:00.000Z","actualizadoEn":"2026-01-01T00:00:00.000Z"},
+  {"id":"c-fimet","nombre":"Fimet","sector":"Manufactura","web":"","notas":"","contactos":[],"creadoEn":"2026-01-01T00:00:00.000Z","actualizadoEn":"2026-01-01T00:00:00.000Z"},
+  {"id":"c-plasticos-bostico","nombre":"Plásticos Bostico","sector":"Manufactura","web":"","notas":"","contactos":[],"creadoEn":"2026-01-01T00:00:00.000Z","actualizadoEn":"2026-01-01T00:00:00.000Z"},
+  {"id":"c-tetra-pak","nombre":"Tetra Pak","sector":"Alimentos","web":"","notas":"","contactos":[],"creadoEn":"2026-01-01T00:00:00.000Z","actualizadoEn":"2026-01-01T00:00:00.000Z"},
+  {"id":"c-tremblay","nombre":"Tremblay","sector":"Manufactura","web":"","notas":"","contactos":[],"creadoEn":"2026-01-01T00:00:00.000Z","actualizadoEn":"2026-01-01T00:00:00.000Z"},
+  {"id":"c-bisignano","nombre":"Bisignano","sector":"Manufactura","web":"","notas":"","contactos":[],"creadoEn":"2026-01-01T00:00:00.000Z","actualizadoEn":"2026-01-01T00:00:00.000Z"},
+  {"id":"c-tec-srl","nombre":"TEC SRL","sector":"Ingeniería","web":"","notas":"","contactos":[],"creadoEn":"2026-01-01T00:00:00.000Z","actualizadoEn":"2026-01-01T00:00:00.000Z"}
+]

@@ -23,6 +23,12 @@ export default function GestionLayout({ children }: { children: ReactNode }) {
           </Link>
           <nav className="hidden sm:flex items-center gap-1">
             <Link
+              href="/gestion/clientes"
+              className="px-3 py-1.5 text-sm text-white/70 hover:text-white hover:bg-white/8 rounded transition-colors"
+            >
+              Clientes
+            </Link>
+            <Link
               href="/gestion/proveedores"
               className="px-3 py-1.5 text-sm text-white/70 hover:text-white hover:bg-white/8 rounded transition-colors"
             >
